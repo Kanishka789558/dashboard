@@ -1,0 +1,30 @@
+/* src/app/ui/global.css */
+/* body {
+  margin: 0;
+  font-family: sans-serif;
+} */
+
+
+/* Global styles for the app */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
